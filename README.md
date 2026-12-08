@@ -28,7 +28,7 @@ All case studies use ordinary static HTML. To add a figure, replace its document
 
 ## Editorial principles
 
-Use the November 2026 résumé for role names, dates and verified results. Distinguish measured results from design targets, illustrative diagrams from released CAD, and ongoing analysis from validated performance. Do not upload proprietary team files or unpublished research without approval. See the review checklist for evidence gaps and image replacements.
+Use the November 2026 résumé for role names, dates and verified results. Distinguish measured results from design targets, illustrative diagrams from released CAD, and ongoing analysis from validated performance. Do not upload proprietary team files or unpublished research without approval. See [ASSET_UPLOAD_GUIDE.md](ASSET_UPLOAD_GUIDE.md) for exact filenames, folders, file formats and upload steps. The case-study pages contain evidence galleries for the supplied CAD, simulation, calculation, paper and competition files.
 
 ## Deployment
 

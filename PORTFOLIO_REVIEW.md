@@ -51,3 +51,10 @@ For the ME 2110 project card on index.html and projects.html, replace the concep
 ## Preview and publish
 
 Check the homepage and every case study on desktop and mobile. Test navigation, anchor links, image captions, print layout and email link. Search for DOCUMENTATION SLOT to see remaining visible placeholder figures. Remove a slot if you cannot provide a useful public artifact; the text remains readable without it. Merge the review branch only when satisfied. The live site remains untouched until your normal deployment process runs.
+
+
+## Expanded project evidence galleries
+
+The four main case studies now include categorized upload slots for the files described in [ASSET_UPLOAD_GUIDE.md](ASSET_UPLOAD_GUIDE.md). The guide is the authoritative filename and folder map. It covers the Trinity demonstrator, CAD, shutters, Python and Monte Carlo outputs, deformation graphs and simulation app link; Off-Road vehicle photos, reducer CAD/FBD and calculation workbook; ME 2110 HOQ, matrices, arm iterations, final robot/field CAD, competition photo and reports; and wind-turbine blade designs, CFD plots, performance graphs and final paper.
+
+Upload assets into `assets/trinity/`, `assets/offroad/`, `assets/me2110/` and `assets/wind-turbine/` on the review branch. Do not upload to `main`. The live app link is intentionally not activated until the owner supplies the exact URL.
