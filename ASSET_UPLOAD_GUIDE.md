@@ -33,7 +33,7 @@ Use the exact names below where possible. File extensions matter. If your origin
 | `trinity-deformation-wind.png` | Wind / environmental deformation graph, if available |
 | `trinity-mirror-orientation-deformation.png` | Mirror angular or relative-alignment result |
 
-**Also send:** the exact public URL of the web application you designed that accepts CAD input and runs the simulations. The portfolio has a dedicated link card waiting for that URL.
+**Simulation web application:** [Trinity Simulation Studio](https://trinity-simulation-studio.onrender.com) is now linked from the Trinity case study, homepage and project index. No separate asset upload is required for the URL.
 
 ## Off-Road
 
@@ -104,7 +104,7 @@ Try to keep individual images under about 5 MB and documents under about 15 MB f
 3. Choose **Add file → Upload files** and drag in the files for that project.
 4. Commit the upload directly to `portfolio-engineering-rebuild`, not `main`.
 5. Repeat for the other project folders.
-6. Send me the filenames you uploaded and the Trinity web-app URL. I can then replace each placeholder with the real image or document link and update captions, layout and cross-links.
+6. Send me the filenames you uploaded. I can then replace each placeholder with the real image or document link and update captions, layout and cross-links.
 
 You can also attach the files directly in this chat instead of uploading them yourself. If you do, group them by project and preserve their original file extensions. I can help identify and place them.
 
