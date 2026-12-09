@@ -24,7 +24,7 @@ Open http://localhost:8000/ in a browser. No package installation, build step or
 - styles.css — shared responsive design system
 - assets/ — original images preserved; additional evidence slots listed in PORTFOLIO_REVIEW.md
 
-All case studies use ordinary static HTML. To add a figure, replace its documentation-slot figure with the example markup in PORTFOLIO_REVIEW.md. The placeholders intentionally make no external image requests.
+All case studies use ordinary static HTML. The four major project galleries now contain links for the 35 supplied project assets in their original formats. Upload them according to ASSET_UPLOAD_GUIDE.md before previewing the branch.
 
 ## Editorial principles
 

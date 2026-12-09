@@ -2,19 +2,9 @@
 
 This branch is a reviewable draft. Original image files are retained. Existing pictures were identified by their filenames and original page captions; confirm they are accurate, yours to share, and not stock or unrelated images. Replace inaccurate images rather than retaining them for visual polish. Do not publish internal CAD, research plots, team reports or client information without permission.
 
-## Fast editing
+## Current asset mapping
 
-1. Upload a real image to assets/ using the exact suggested filename below.
-2. In the corresponding HTML page, find the figure with data-asset matching the filename.
-3. Replace the placeholder's inner div with the markup below, keeping the caption and updating it with actual context.
-
-    <div class="image-frame"><img src="assets/your-image.jpg" alt="Specific description of the image" loading="lazy" decoding="async"></div>
-
-Add actual test conditions, units, material, dimensions or plot labels to captions where relevant. Screenshots of CAD and simulations are strongest when the reader can tell what they prove. Keep plots readable on mobile. Compress large photos and remove sensitive metadata.
-
-## Current asset checklist
-
-Use [ASSET_UPLOAD_GUIDE.md](ASSET_UPLOAD_GUIDE.md) as the single authoritative list of filenames and folders. All image slots use JPEG (.jpg). Trinity includes gravity and thermal deformation plus D-90 and RMS optical metrics; wind and mirror-angular deformation slots are removed. Wind turbine CFD content remains, but CFD images are deferred.
+See [ASSET_UPLOAD_GUIDE.md](ASSET_UPLOAD_GUIDE.md) for the exact 35 supplied filenames. The gallery markup and full-size links are prepared for the original PNG/JPEG images and four supporting documents. Upload the organized asset folders before previewing; no STEP downloads are required.
 
 ## Facts to verify before publishing
 
@@ -30,11 +20,9 @@ Use [ASSET_UPLOAD_GUIDE.md](ASSET_UPLOAD_GUIDE.md) as the single authoritative l
 
 ## Preview and publish
 
-Check the homepage and every case study on desktop and mobile. Test navigation, anchor links, image captions, print layout and email link. Search for pending-media to see remaining visible placeholder figures. Remove a slot if you cannot provide a useful public artifact; the text remains readable without it. Merge the review branch only when satisfied. The live site remains untouched until your normal deployment process runs.
+Check the homepage and every case study on desktop and mobile. Test navigation, anchor links, image captions, print layout and email link. Check every evidence image and document link after uploading the asset package. Merge the review branch only when satisfied. The live site remains untouched until your normal deployment process runs.
 
 
 ## Expanded project evidence galleries
 
-The four main case studies now include categorized upload slots for the files described in [ASSET_UPLOAD_GUIDE.md](ASSET_UPLOAD_GUIDE.md). The guide is the authoritative filename and folder map. It covers the Trinity demonstrator, CAD, shutters, Python and Monte Carlo outputs, deformation graphs and simulation app link; Off-Road vehicle photos, reducer CAD/FBD and calculation workbook; ME 2110 HOQ, matrices, arm iterations, final robot/field CAD, competition photo and reports; and wind-turbine blade designs, CFD plots, performance graphs and final paper.
-
-Upload assets into `assets/trinity/`, `assets/offroad/`, `assets/me2110/` and `assets/wind-turbine/` on the review branch. Do not upload to `main`. The simulation app is linked at https://trinity-simulation-studio.onrender.com. Confirm the hosted application loads and its public-facing workflow is ready before merging.
+The four main case studies contain categorized image galleries, captions, full-resolution image links and technical document links. The Trinity Simulation Studio remains linked at https://trinity-simulation-studio.onrender.com. Verify actual asset availability and public sharing permission before merging.
