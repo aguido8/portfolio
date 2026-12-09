@@ -8,33 +8,13 @@ This branch is a reviewable draft. Original image files are retained. Existing p
 2. In the corresponding HTML page, find the figure with data-asset matching the filename.
 3. Replace the placeholder's inner div with the markup below, keeping the caption and updating it with actual context.
 
-    <div class="image-frame"><img src="assets/your-image.png" alt="Specific description of the image" loading="lazy" decoding="async"></div>
+    <div class="image-frame"><img src="assets/your-image.jpg" alt="Specific description of the image" loading="lazy" decoding="async"></div>
 
 Add actual test conditions, units, material, dimensions or plot labels to captions where relevant. Screenshots of CAD and simulations are strongest when the reader can tell what they prove. Keep plots readable on mobile. Compress large photos and remove sensitive metadata.
 
-## Suggested images in priority order
+## Current asset checklist
 
-| Page | Filename | What to include |
-|---|---|---|
-| Trinity | trinity-prototype.jpg | Scaled printed frame and joint close-up |
-| Trinity | trinity-python-model.png | CAD-derived node/member model and displacement scale |
-| Trinity | trinity-monte-carlo.png | Matched optical spot clouds, field angles, units and sample count |
-| Trinity | trinity-operations.jpg | Approved telescope operations or optical-protection concept |
-| Off-Road | offroad-loadcase.png | Sanitized FBD and governing load calculations |
-| Off-Road | offroad-reducer-cad.png | Actual CAD, material and key tolerances |
-| Off-Road | offroad-reducer-machined.jpg | Actual manufactured reducer or installed joint |
-| Off-Road | offroad-fea.png | Stress/deformation plot with load, restraints, units |
-| ME 2110 | me2110-hoq.png | HOQ or weighted decision matrix excerpt |
-| ME 2110 | me2110-assembly.png | Final CAD with mechanism labels |
-| ME 2110 | me2110-fabrication.jpg | As-built robot, chassis and mechanism details |
-| ME 2110 | me2110-test.jpg | Autonomous testing or competition run |
-| ME 2110 | me2110-iteration.png | Failed component beside revised geometry |
-| Wind turbine | turbine-rotor-detail.jpg | Rotor/motor connection |
-| Wind turbine | turbine-blade-cad.png | Blade geometry and CFD domain |
-| Wind turbine | turbine-cfd.png | Velocity or pressure contour with legend |
-| Wind turbine | turbine-paper.png | Approved excerpt from the technical paper |
-
-For the ME 2110 project card on index.html and projects.html, replace the concept schematic with an image tag for the real assembly when available. The existing original photo and CAD images on other cards can be replaced in place.
+Use [ASSET_UPLOAD_GUIDE.md](ASSET_UPLOAD_GUIDE.md) as the single authoritative list of filenames and folders. All image slots use JPEG (.jpg). Trinity includes gravity and thermal deformation plus D-90 and RMS optical metrics; wind and mirror-angular deformation slots are removed. Wind turbine CFD content remains, but CFD images are deferred.
 
 ## Facts to verify before publishing
 
@@ -50,7 +30,7 @@ For the ME 2110 project card on index.html and projects.html, replace the concep
 
 ## Preview and publish
 
-Check the homepage and every case study on desktop and mobile. Test navigation, anchor links, image captions, print layout and email link. Search for DOCUMENTATION SLOT to see remaining visible placeholder figures. Remove a slot if you cannot provide a useful public artifact; the text remains readable without it. Merge the review branch only when satisfied. The live site remains untouched until your normal deployment process runs.
+Check the homepage and every case study on desktop and mobile. Test navigation, anchor links, image captions, print layout and email link. Search for pending-media to see remaining visible placeholder figures. Remove a slot if you cannot provide a useful public artifact; the text remains readable without it. Merge the review branch only when satisfied. The live site remains untouched until your normal deployment process runs.
 
 
 ## Expanded project evidence galleries
