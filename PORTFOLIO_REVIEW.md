@@ -26,3 +26,7 @@ Check the homepage and every case study on desktop and mobile. Test navigation, 
 ## Expanded project evidence galleries
 
 The four main case studies contain categorized image galleries, captions, full-resolution image links and technical document links. The Trinity Simulation Studio remains linked at https://trinity-simulation-studio.onrender.com. Verify actual asset availability and public sharing permission before merging.
+
+## Technical narrative expansion
+
+The evidence captions now discuss geometry, modeling methodology, measured outputs and limitations. The ME 2110 interim and final reports support the requirements, concept rankings, fabrication and scoring history. The 2024 turbine paper supports the small-rig tests, but not the résumé's separate 15–20 W claim; the public narrative distinguishes the two. The suspension workbook's 2,307.31 reaction is labeled chassis side, so it is not asserted as the outboard reducer load. Confirm unresolved model units and optical acceptance criteria, especially the plotted gravity Z response, before making final performance claims.
