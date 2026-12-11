@@ -33,3 +33,8 @@ Use the November 2026 résumé for role names, dates and verified results. Disti
 ## Deployment
 
 Review the draft pull request and preview the branch locally. Merge to main only when the content and assets are approved. No deployment settings or workflows are changed by this redesign.
+
+
+## Professional design preview
+
+The `portfolio-professional-design` branch layers a new project-led design system over the existing static HTML. No build system or external JavaScript packages are required. See `DESIGN_SYSTEM.md` for rationale and review steps. Run `python3 -m http.server 8000` from the checkout to preview locally.
