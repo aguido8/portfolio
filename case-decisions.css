@@ -1,0 +1,10 @@
+/* Case-study briefs: use the existing portfolio type and color system. */
+.decision-summary{scroll-margin-top:6rem}
+.decision-summary>h3{margin-top:1.1rem;margin-bottom:.35rem;font-size:1rem}
+.decision-summary>p:not(.section-index){max-width:75ch}
+.decision-rows{margin-top:1.25rem;border-top:1px solid rgba(100,116,139,.3)}
+.decision-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem;align-items:start;padding:1rem 0;border-bottom:1px solid rgba(100,116,139,.3)}
+.decision-row h3{font-size:.94rem;line-height:1.4;margin:0 0 .3rem}
+.decision-row p{font-size:.94rem;line-height:1.65;margin:0;max-width:70ch}
+.decision-row .text-link{font-size:.8rem;white-space:nowrap;align-self:center}
+@media(max-width:650px){.decision-row{grid-template-columns:1fr;gap:.45rem}.decision-row .text-link{justify-self:start}}
